@@ -1,0 +1,286 @@
+[
+    {
+        "goal": "What were March sales and what is 12% of that?",
+        "steps": [
+            {
+                "thought": "I need to retrieve the requested month's sales.",
+                "action": "query_sales",
+                "arguments": {
+                    "month": "March"
+                },
+                "observation": {
+                    "result": {
+                        "month": "March",
+                        "total_sales": 100000.0
+                    }
+                }
+            },
+            {
+                "thought": "I need to calculate 12 percent of the sales.",
+                "action": "calculate",
+                "arguments": {
+                    "expression": "100000.0 * 12 / 100"
+                },
+                "observation": {
+                    "result": 12000.0
+                }
+            }
+        ],
+        "tokens_used": 64,
+        "status": "completed"
+    },
+    {
+        "goal": "How many paid leave days do employees get?",
+        "steps": [
+            {
+                "thought": "I need to search the company knowledge base.",
+                "action": "search_kb",
+                "arguments": {
+                    "query": "How many paid leave days do employees get?"
+                },
+                "observation": {
+                    "result": [
+                        "Employees receive 18 paid leave days per year.",
+                        "Maximum 5 unused paid leave days can be carried forward.",
+                        "Employees receive 12 sick leave days per year."
+                    ]
+                }
+            }
+        ],
+        "tokens_used": 107,
+        "status": "completed"
+    },
+    {
+        "goal": "Draft an email to my manager about the business operations report.",
+        "steps": [
+            {
+                "thought": "I need to prepare an email draft.",
+                "action": "draft_email",
+                "arguments": {
+                    "to": "manager@company.com",
+                    "subject": "Business Operations Update",
+                    "body": "Hello Manager, the business operations report is ready."
+                },
+                "observation": {
+                    "result": {
+                        "status": "draft_created",
+                        "to": "manager@company.com",
+                        "subject": "Business Operations Update",
+                        "body": "Hello Manager, the business operations report is ready.",
+                        "message": "Mock email created. No email was sent."
+                    }
+                }
+            }
+        ],
+        "tokens_used": 153,
+        "status": "completed"
+    },
+    {
+        "goal": "What were the previous sales results?",
+        "steps": [
+            {
+                "thought": "I need to retrieve the requested month's sales.",
+                "action": "query_sales",
+                "arguments": {
+                    "month": "March"
+                },
+                "observation": {
+                    "result": {
+                        "month": "March",
+                        "total_sales": 100000.0
+                    }
+                }
+            },
+            {
+                "thought": "I need to calculate 12 percent of the sales.",
+                "action": "calculate",
+                "arguments": {
+                    "expression": "100000.0 * 12 / 100"
+                },
+                "observation": {
+                    "result": 12000.0
+                }
+            }
+        ],
+        "tokens_used": 64,
+        "status": "completed"
+    },
+    {
+        "goal": "What were March sales and what is 12% of that?",
+        "steps": [
+            {
+                "thought": "I need to retrieve the requested month's sales.",
+                "action": "query_sales",
+                "arguments": {
+                    "month": "March"
+                },
+                "observation": {
+                    "result": {
+                        "month": "March",
+                        "total_sales": 100000.0
+                    }
+                }
+            },
+            {
+                "thought": "I need to calculate 12 percent of the sales.",
+                "action": "calculate",
+                "arguments": {
+                    "expression": "100000.0 * 12 / 100"
+                },
+                "observation": {
+                    "result": 12000.0
+                }
+            }
+        ],
+        "tokens_used": 64,
+        "status": "completed"
+    },
+    {
+        "goal": "How many paid leave days do employees get?",
+        "steps": [
+            {
+                "thought": "I need to search the company knowledge base.",
+                "action": "search_kb",
+                "arguments": {
+                    "query": "How many paid leave days do employees get?"
+                },
+                "observation": {
+                    "result": [
+                        "Employees receive 18 paid leave days per year.",
+                        "Maximum 5 unused paid leave days can be carried forward.",
+                        "Employees receive 12 sick leave days per year."
+                    ]
+                }
+            }
+        ],
+        "tokens_used": 107,
+        "status": "completed"
+    },
+    {
+        "goal": "Draft an email to my manager about the business operations report.",
+        "steps": [
+            {
+                "thought": "I need to prepare an email draft and request human approval.",
+                "action": "draft_email",
+                "arguments": {
+                    "to": "manager@company.com",
+                    "subject": "Business Operations Update",
+                    "body": "Hello Manager, the business operations report is ready."
+                },
+                "observation": {
+                    "result": {
+                        "status": "approved",
+                        "to": "manager@company.com",
+                        "subject": "Business Operations Update",
+                        "body": "Hello Manager, the business operations report is ready.",
+                        "message": "Human approved the draft. Mock only - no email was sent."
+                    }
+                }
+            }
+        ],
+        "tokens_used": 166,
+        "status": "completed"
+    },
+    {
+        "goal": "What were the previous sales results?",
+        "steps": [
+            {
+                "thought": "I need to retrieve the requested month's sales.",
+                "action": "query_sales",
+                "arguments": {
+                    "month": "March"
+                },
+                "observation": {
+                    "result": {
+                        "month": "March",
+                        "total_sales": 100000.0
+                    }
+                }
+            }
+        ],
+        "tokens_used": 34,
+        "status": "completed"
+    },
+    {
+        "goal": "What were March sales and what is 12% of that?",
+        "steps": [
+            {
+                "thought": "I need to retrieve the requested month's sales.",
+                "action": "query_sales",
+                "arguments": {
+                    "month": "March"
+                },
+                "observation": {
+                    "result": {
+                        "month": "March",
+                        "total_sales": 100000.0
+                    }
+                }
+            },
+            {
+                "thought": "I need to calculate 12 percent of the sales.",
+                "action": "calculate",
+                "arguments": {
+                    "expression": "100000.0 * 12 / 100"
+                },
+                "observation": {
+                    "result": 12000.0
+                }
+            }
+        ],
+        "tokens_used": 64,
+        "status": "completed"
+    },
+    {
+        "goal": "How many paid leave days do employees get?",
+        "steps": [
+            {
+                "thought": "I need to search the company knowledge base.",
+                "action": "search_kb",
+                "arguments": {
+                    "query": "How many paid leave days do employees get?"
+                },
+                "observation": {
+                    "result": [
+                        "Employees receive 18 paid leave days per year.",
+                        "Maximum 5 unused paid leave days can be carried forward.",
+                        "Employees receive 12 sick leave days per year."
+                    ]
+                }
+            }
+        ],
+        "tokens_used": 107,
+        "status": "completed"
+    },
+    {
+        "goal": "Draft an email to my manager about the business operations report.",
+        "steps": [
+            {
+                "thought": "I need to prepare an email draft and request human approval.",
+                "action": "draft_email",
+                "arguments": {
+                    "to": "manager@company.com",
+                    "subject": "Business Operations Update",
+                    "body": "Hello Manager, the business operations report is ready."
+                },
+                "observation": {
+                    "result": {
+                        "status": "approved",
+                        "to": "manager@company.com",
+                        "subject": "Business Operations Update",
+                        "body": "Hello Manager, the business operations report is ready.",
+                        "message": "Human approved the draft. Mock only - no email was sent."
+                    }
+                }
+            }
+        ],
+        "tokens_used": 166,
+        "status": "completed"
+    },
+    {
+        "goal": "What were the previous sales results?",
+        "steps": [],
+        "tokens_used": 48,
+        "status": "completed"
+    }
+]

@@ -1,0 +1,8 @@
+[
+    "draft_email: {'result': {'status': 'approved', 'to': 'manager@company.com', 'subject': 'Business Operations Update', 'body': 'Hello Manager, the business operations report is ready.', 'message': 'Human approved the draft. Mock only - no email was sent.'}}",
+    "query_sales: {'result': {'month': 'March', 'total_sales': 100000.0}}",
+    "query_sales: {'result': {'month': 'March', 'total_sales': 100000.0}}",
+    "calculate: {'result': 12000.0}",
+    "search_kb: {'result': ['Employees receive 18 paid leave days per year.', 'Maximum 5 unused paid leave days can be carried forward.', 'Employees receive 12 sick leave days per year.']}",
+    "draft_email: {'result': {'status': 'approved', 'to': 'manager@company.com', 'subject': 'Business Operations Update', 'body': 'Hello Manager, the business operations report is ready.', 'message': 'Human approved the draft. Mock only - no email was sent.'}}"
+]
